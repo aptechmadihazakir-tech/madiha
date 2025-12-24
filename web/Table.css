@@ -1,0 +1,223 @@
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(212, 211, 211);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(1, 1, 21);
+    color: white;
+}
+
+.logo {
+    margin-left: 13px;
+    font-size: 19px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    margin-right: 13px;
+}
+
+ul li {
+    list-style: none;
+}
+
+ul li a {
+    text-decoration: none;
+    margin-inline: 20px;
+    font-size: 20px;
+    color: white;
+}
+
+ul li a:hover,
+ul li a.active {
+    color: rgb(4, 219, 219);
+    font-weight: 600;
+}
+
+.icon {
+    display: none;
+    align-items: center;
+    font-size: 30px;
+    margin-right: 12px;
+    color: white;
+}
+
+@media only screen and (max-width:600px) {
+    nav ul {
+        display: none;
+    }
+
+    .icon {
+        display: flex;
+        cursor: pointer;
+    }
+    .showData{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 55px;
+        background-color: rgb(149, 147, 147);
+        width: 100%;
+        height: 240px;
+        gap: 20px;
+        padding: 0;
+        text-align: center;
+    }
+}<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+    <link rel="stylesheet" href="./project.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <h1>Shoppy</h1>
+            </div>
+            <ul>
+                <li><a href="" class="active">Home</a></li>
+                <li><a href="">Shop</a></li>
+                <li><a href="">Review</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">Contact</a></l i>
+            </ul>
+            <div class="icon">
+
+                <i id="bar" class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+        <!--main page-->
+        <div class="main">
+            <div class="mainText">
+                <h2>Fashion Hub</h2>
+                <h1>Fashion for Always</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum doloribus iure architecto? Eos
+                    dolorem alias, accusantium explicabo aliquam esse quo possimus ullam! Obcaecati odit voluptatibus
+                    consectetur mollitia molestias voluptatum facere.</p>
+                <button>Explore</button>
+            </div>
+            <img src="../21.jpg" alt="">
+        </div>
+        <!--shopping card-->
+        <div class="shop">
+            <div class="head">
+                <h1>Treding <span>Cloth's</span></h1>
+            </div>
+            <div class="cards">
+                <div class="crd">
+                    <img src="../4.jpg" alt="">
+                    <h3>top</h3>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h3>$221</h3>
+                </div>
+                <div class="crd">
+                    <img src="../20.jpg" alt="">
+                    <h3>top</h3>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h3>$221</h3>
+                </div>
+                <div class="crd">
+                    <img src="../13.jpg" alt="">
+                    <h3>top</h3>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h3>$221</h3>
+                </div>
+            </div>
+        
+            <div class="cards">
+                <div class="crd">
+                    <img src="../3.jpeg" alt="">
+                    <h3>top</h3>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h3>$221</h3>
+                </div>
+                <div class="crd">
+                    <img src="../14.avif" alt="">
+                    <h3>top</h3>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h3>$221</h3>
+                </div>
+                <div class="crd">
+                    <img src="../9.jpg" alt="">
+                    <h3>top</h3>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <h3>$221</h3>
+                </div>
+            </div>
+
+            <!--review-->
+            <div class="Customer">
+                <div class="head">
+                    <h1>Customer <span>Review</span></h1>
+                </div>
+                <div class="review">
+                    <div class="rcard">
+                        <img src="" alt="">
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, doloremque quam.</p>
+                        <button>More.</button>
+                    </div><div class="rcard">
+                        <img src="" alt="">
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, doloremque quam.</p>
+                        <button>More.</button>
+                    </div><div class="rcard">
+                        <img src="" alt="">
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, doloremque quam.</p>
+                        <button>More.</button>
+                    </div>
+                </div>
+
+                
+
+            </div>
+        </div>
+    </div>
+    <script src="./project.js"></script>
+</body>
+
+</html>let icon = document.querySelector(".icon");
+let ul = document.querySelector("ul");
+
+icon.addEventListener("click", () => {
+    ul.classList.toggle("showData");
+    console.log(ul);
+
+    if (ul.className == "showData") {
+        document.getElementById("bar").className = "fa-solid fa-xmark";
+    }else{
+        document.getElementById("bar").className= "fa-solid fa-bars";
+    }
+})

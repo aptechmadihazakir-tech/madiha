@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+</head>
+
+<body>
+    <script>
+        function data ()
+        {
+        var a = document.getElementById("n1").Value;
+        var b = document.getElementById("n2").Value;
+        var c = document.getElementById("n3").Value;
+        var d = document.getElementById("n4").Value;
+
+        if (a == ""| |b == "" | |c == "" | |d == ""); 
+        {
+            alert("All Fields are mendatory");
+        }
+    }
+    </script>
+
+    <form onsubmit="data ()">
+        UserId: <input type="text" id="n1">
+        Contact: <input type="text" id="n2">
+        Password: <input type="password" id="n3">
+        Confirm Password: <input type="Pass" id="n4"><br><br>
+        <input type="submit" value="submit Your Data">
+    </form>
+    <script src="./Form.js"></script>
+</body>
+
+</html>

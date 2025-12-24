@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List in HTML</title>
+</head>
+<body>
+     <H1>List in HTML</H1>
+
+     <h3>Ordered List</h3>
+     <ol>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Contact</li>
+     </ol>
+
+         <h3>Unordered List</h3>     
+         <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Contact</li>
+         </ul>
+
+         <h3>Definaion list</h3>
+         <dl>
+         <b><dt>HTML</dt></b>
+
+    <dd>Hypertext Markup Language is the standard markup language for documents designed to be displayed in a web browser. It defines the content and structure of web content. It is often assisted by technologies such as Cascading Style Sheets and scripting languages such as JavaScript.Key Characteristics:
+Block-level element:<p> The tag is a block-level element, meaning it typically starts on a new line and takes up the full available width in its containing element.
+Automatic margins: Browsers usually apply a small default margin above and below paragraphs, creating visual separation between them and other elements.
+Text wrapping: Text within a paragraph will automatically wrap to the next line when it reaches the edge of the browser window or its container.
+Ignoring whitespace: HTML generally ignores extra whitespace (multiple spaces, tabs, or newlines) within a tag when rendering the page. To force a line break within a paragraph, the tag must be used.
+
+          <b><dt>CCS</dt></b>
+
+     <dd>CCS is your go-to retailer for skaters of all levels. Shop a vast selection of skateboards, skate apparel, shoes, and more.
+ CSS is used to style paragraphs in HTML documents, which are typically defined using the <p> tag. Various CSS properties can be applied to control the appearance and layout of paragraph text.
+Common CSS properties for styling paragraphs include:
+Font Styling:
+font-family: Specifies the font to be used (e.g., Arial, serif).
+font-size: Sets the size of the text (e.g., 16px, 1.2em).
+font-weight: Controls the boldness of the text (e.g., normal, bold).
+font-style: Applies italic or oblique styles (e.g., normal, italic).
+color: Sets the color of the text.     
+
+          <b><dt>JavaScript</dt></b>
+
+       <Dd>In JavaScript, you can interact with and manipulate HTML paragraph elements (<p>) in various ways. This includes creating new paragraphs, adding or changing their content, and styling them.</Dd>
+        <br>
+
+
+
+        <br>
+1. <b>Creating a new paragraph element:</b>
+
+JavaScript
+
+Const newParagraph = document.createElement("p");
+This line creates a new  element in memory, but it's not yet part of the visible document.
+<br>
+
+
+<br>
+2.<b> Adding text content to a paragraph:</b>
+JavaScript
+
+newParagraph.textContent = "This is a new paragraph created with JavaScript.";
+// Or, for HTML content:
+// newParagraph.innerHTML = "This is a <strong>new</strong> paragraph.";
+textContent assigns plain text, while innerHTML allows you to inject HTML content, including other tags.
+<br>
+
+
+<br>
+
+3. <b>Appending the paragraph to the document:</b>
+JavaScript
+
+const body = document.querySelector("body"); // Get the body element
+body.appendChild(newParagraph); // Add the new paragraph to the body
+You can append the paragraph to any existing element on the page using appendChild().
+
+
+
+<br>
+<br>
+4. <b>Using paragraph tags within document.write():</b>
+While less common in modern web development, you can also use document.write() to directly insert HTML, including paragraph tags, into the document during page loading.
+JavaScript
+document.write This paragraph is added using document.write()
+However, document.write() should be used with caution as it can overwrite existing content if called after the page has loaded.
+
+
+
+ </dt>
+
+        </p> 
+            
+</body>
+</html>
